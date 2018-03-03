@@ -2,7 +2,7 @@ Arqutectura de los mensajes:
 
 Arquitectura de información en Wiring:
 
-id:#;status:(abierto=true, cerrado=false);suspiciousAttempt:(false-true);presence:(false-true)
+id:#;status:(abierto=true, cerrado=false);suspiciousAttempt:(false-true);presence:(false-true);longAperture:(false-true)
 
 Node-Red
 
