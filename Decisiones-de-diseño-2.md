@@ -6,7 +6,7 @@ id:#;alert:<<Alert Name>>
 
 Node-Red
 
-JSON: { "ID":#,"alert":"<<Alert Name>>" }
+JSON: {"id":#,"alert":"<<Alert Name>>"}
 
 Cliente A: Wiring ID=1 Cliente B: Wiring ID=2 Seguridad: Wiring ID=1, Wiring ID=2
 
